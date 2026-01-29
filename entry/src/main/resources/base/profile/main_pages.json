@@ -1,0 +1,18 @@
+{
+  "src": [
+    "pages/LoginPage",
+    "pages/HomePage",
+    "pages/MinePage",
+    "pages/RegistrationSuccessPage",
+    "pages/PrivacyPage",
+    "pages/CustomerServicePage",
+    "pages/my/ProfilePage",
+    "pages/my/SettingPage",
+    "pages/my/EditProfilePage",
+    "pages/work/indexPage",
+    "pages/my/UpdatePwdPage",
+    "pages/demo/FormDemoPage",
+    "pages/demo/FormValidatePage",
+    "pages/demo/ShopDemoPage"
+  ]
+}
