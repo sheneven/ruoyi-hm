@@ -1,0 +1,136 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "This module template implements Login functions."
+    },
+    {
+      "name": "ability_desc",
+      "value": "This ability loads LoginPage."
+    },
+    {
+      "name": "ability_label",
+      "value": "Login Ability"
+    },
+    {
+      "name": "title",
+      "value": "登录"
+    },
+    {
+      "name": "username",
+      "value": "账号"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "register",
+      "value": "注册"
+    },
+    {
+      "name": "jump_mine_page_text",
+      "value": "Click to go to my page"
+    },
+    {
+      "name": "register_success_text",
+      "value": "Register success"
+    },
+    {
+      "name": "problem_encountered",
+      "value": "Problem encountered"
+    },
+    {
+      "name": "privacy_statement",
+      "value": "Privacy statement"
+    },
+    {
+      "name": "mine_page_title",
+      "value": "My"
+    },
+    {
+      "name": "user_nickname",
+      "value": "Han Meimei"
+    },
+    {
+      "name": "component_list_item_text",
+      "value": "Title%d"
+    },
+    {
+      "name": "service_hotline",
+      "value": "Service hotline"
+    },
+    {
+      "name": "email",
+      "value": "Official email address"
+    },
+    {
+      "name": "hotline_number",
+      "value": "12xxx"
+    },
+    {
+      "name": "email_address",
+      "value": "xxx@yyy.com"
+    },
+    {
+      "name": "contact_customer_service",
+      "value": "Contact customer service"
+    },
+    {
+      "name": "access_net_reason",
+      "value": "访问网络"
+    },
+    {
+      "name": "access_file_reason",
+      "value": "访问本地文件"
+    },
+    {
+      "name": "captcha_code",
+      "value": "验证码"
+    },
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "comment_placeholder",
+      "value": "说点什么…"
+    },
+    {
+      "name": "official_review",
+      "value": "官方主播"
+    },
+    {
+      "name": "store_name",
+      "value": "官方直播间"
+    },
+    {
+      "name": "number_of_viewers",
+      "value": "73.86万人观看"
+    },
+    {
+      "name": "preferential_scheme",
+      "value": "XX元店铺通用红包"
+    },
+    {
+      "name": "pocket_baby",
+      "value": "口袋宝贝"
+    },
+    {
+          "name": "currency_symbol",
+          "value": "￥ "
+        },
+        {
+          "name": "microphone_reason",
+          "value": "需要使用麦克风进行语音输入"
+        },
+        {
+          "name": "write_audio_reason",
+          "value": "需要保存录音文件"
+        }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "debug",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "D:/hairuishixi/huawei/key/tiaoshi .cer",
+          "keyAlias": "ruoyi",
+          "keyPassword": "0000001A5326BF32BBDE61CF91966A75A2105EFE1FBABAF377603C6CF425DD8CB1BC1F7269EABADEF5D4",
+          "profile": "D:/hairuishixi/huawei/key/tiaoshiDebug.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "D:/hairuishixi/huawei/key/ruoyi.p12",
+          "storePassword": "0000001A4EEE7AFEFBBC2C3FDB520A6929DF38754CA15A810F2CB33A215D5DF69A8D3BE3B259CC0F47D6"
+        }
+      },
+      {
+        "name": "release",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "D:/hairuishixi/huawei/key/fabu.cer",
+          "keyAlias": "ruoyi",
+          "keyPassword": "0000001A62D418863A813573A2B46A7D70B61FD355369D1E2ED2AABDD476E07DA0392A3CD8513A892B0B",
+          "profile": "D:/hairuishixi/huawei/key/fabuRelease.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "D:/hairuishixi/huawei/key/ruoyi.p12",
+          "storePassword": "0000001A28E109F87C099E855D6CB61CCE78C38A12C6F2B3A80CFE6287047F658B963372EBC3600C9858"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "release",
+        "compatibleSdkVersion": "4.0.0(10)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

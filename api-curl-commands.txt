@@ -1,0 +1,67 @@
+伊旗大数据智能助手移动端 API 接口 curl 命令
+生成日期: 2026-01-26
+
+==========================================
+
+1. 发送消息/智能查询 API
+接口地址: POST http://116.136.142.7:6679/prod-api/data/sql/personResult
+
+curl 命令:
+curl -X POST "http://116.136.142.7:6679/prod-api/data/sql/personResult" \
+  -H "Content-Type: application/json" \
+  -d '{"question": "查询张三"}'
+
+参数说明:
+- question: 用户输入的查询问题（字符串），支持自然语言查询
+
+响应示例:
+{
+  "code": 200,
+  "msg": "查询成功",
+  "data": [
+    {
+      "id": 1,
+      "name": "张三",
+      "sex": "男",
+      "birth": "1990-01-01",
+      "id_no": "123456789012345678",
+      "mobile_no": "13800138000",
+      "place": "内蒙古鄂尔多斯市",
+      "fj_place": "内蒙古鄂尔多斯市",
+      "nation": "汉族",
+      "career": "工程师",
+      "gzdw": "某公司",
+      "edu": "本科"
+    }
+  ]
+}
+
+==========================================
+
+2. 语音转文字 API
+接口地址: POST http://116.115.106.230:61014/coze/Transcription
+
+curl 命令 (H5环境):
+curl -X POST "http://116.115.106.230:61014/coze/Transcription" \
+  -F "file=@audio.wav"
+
+curl 命令 (非H5环境):
+curl -X POST "http://116.115.106.230:61014/coze/Transcription" \
+  -F "file=@audio.wav"
+
+参数说明:
+- file: 音频文件（支持WAV、MP3等格式）
+
+响应示例:
+{
+  "code": 200,
+  "data": "查询张三的人员信息",
+  "msg": "success"
+}
+
+==========================================
+
+注意：
+1. 请根据实际环境修改接口地址
+2. 语音转文字接口需要提供有效的音频文件路径
+3. 发送查询接口需要用户已登录并获取有效的认证信息

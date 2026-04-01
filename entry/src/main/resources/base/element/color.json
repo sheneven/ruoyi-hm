@@ -1,0 +1,356 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "privacy_statement_font",
+      "value": "#007DFF"
+    },
+    {
+      "name": "problem_encountered_font",
+      "value": "#007DFF"
+    },
+    {
+      "name": "register_font_clickable",
+      "value": "#007DFF"
+    },
+    {
+      "name": "title",
+      "value": "#182431"
+    },
+    {
+      "name": "text_input_place_holder",
+      "value": "#99182431"
+    },
+    {
+      "name": "login_btn_normal",
+      "value": "#66007DFF"
+    },
+    {
+      "name": "login_btn_enabled",
+      "value": "#007DFF"
+    },
+    {
+      "name": "login_font_normal",
+      "value": "#66FFFFFF"
+    },
+    {
+      "name": "register_btn_clickable",
+      "value": "#0D000000"
+    },
+    {
+      "name": "divider",
+      "value": "#33000000"
+    },
+    {
+      "name": "login_input_text_background",
+      "value": "#f5f6f7"
+    },
+    {
+      "name": "login_page_background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "register_success_text_font",
+      "value": "#e6000000"
+    },
+    {
+      "name": "jump_text_font",
+      "value": "#007DFF"
+    },
+    {
+      "name": "item_divider",
+      "value": "#0D000000"
+    },
+    {
+      "name": "detail_background",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "text",
+      "value": "#182431"
+    },
+    {
+      "name": "text_opacity",
+      "value": "#99182431"
+    },
+    {
+      "name": "input_border_color",
+      "value": "#33000000"
+    },
+    {
+      "name": "common_background_1",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "common_background_2",
+      "value": "#F7F7F7"
+    },
+    {
+      "name": "common_background_3",
+      "value": "#0D000000"
+    },
+    {
+      "name": "common_border_color_1",
+      "value": "#33000000"
+    },
+    {
+      "name": "common_border_color_2",
+      "value": "#0D000000"
+    },
+    {
+      "name": "common_border_color_3",
+      "value": "#66000000"
+    },
+    {
+      "name": "common_border_color_4",
+      "value": "#1A000000"
+    },
+    {
+      "name": "common_divider_color",
+      "value": "#0D000000"
+    },
+    {
+      "name": "tab_sel_color",
+      "value": "#D0092D"
+    },
+    {
+      "name": "tab_background_color",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "normal_font_color",
+      "value": "#182431"
+    },
+    {
+      "name": "welfare_tip_background",
+      "value": "#0D000000"
+    },
+    {
+      "name": "button_color",
+      "value": "#E64566"
+    },
+    {
+      "name": "home_background",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "section_feature_border_color",
+      "value": "#66D0092D"
+    },
+    {
+      "name": "section_text",
+      "value": "#D0092D"
+    },
+    {
+      "name": "section_tip_background",
+      "value": "#EA1559"
+    },
+    {
+      "name": "original_price_color",
+      "value": "#66000000"
+    },
+    {
+      "name": "home_header_text_color",
+      "value": "#99000000"
+    },
+    {
+      "name": "classify_indicator_color",
+      "value": "#1A000000"
+    },
+    {
+      "name": "classify_indicator_selected_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "classify_navigation_font_color",
+      "value": "#99000000"
+    },
+    {
+      "name": "classify_navigation_selected_font_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "classify_navigation_divider_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "classify_navigation_content_color_sm",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "classify_navigation_content_color",
+      "value": "#F7F7F7"
+    },
+    {
+      "name": "classify_header_input_placeholder",
+      "value": "#000000"
+    },
+    {
+      "name": "classify_header_input_background",
+      "value": "#0D000000"
+    },
+    {
+      "name": "categories_divider_color_selected",
+      "value": "#1A000000"
+    },
+    {
+      "name": "categories_divider_color",
+      "value": "#D0092D"
+    },
+    {
+      "name": "bag_discount_background",
+      "value": "#F2FAFAFA"
+    },
+    {
+      "name": "shop_card_foot_button",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "shop_card_font_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "shop_card_type_font",
+      "value": "#99000000"
+    },
+    {
+      "name": "add_button_border",
+      "value": "#333333"
+    },
+    {
+      "name": "card_gift_font",
+      "value": "#E6000000"
+    },
+    {
+      "name": "living_background",
+      "value": "#1AFFFFFF"
+    },
+    {
+      "name": "living_border_color",
+      "value": "#1A000000"
+    },
+    {
+      "name": "swiper_indicator_background",
+      "value": "#66000000"
+    },
+    {
+      "name": "products_compare",
+      "value": "#0D000000"
+    },
+    {
+      "name": "products_info",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "time_tip_background",
+      "value": "#FFAE0D0D"
+    },
+    {
+      "name": "products_info_background_1",
+      "value": "#1ACF0A2C"
+    },
+    {
+      "name": "products_info_background_2",
+      "value": "#B3CF0A2C"
+    },
+    {
+      "name": "products_info_text",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "divider_color",
+      "value": "#19000000"
+    },
+    {
+      "name": "config_tip_background",
+      "value": "#05000000"
+    },
+    {
+      "name": "util_button_1",
+      "value": "#0D000000"
+    },
+    {
+      "name": "util_button_2",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "user_comments_tag_background",
+      "value": "#0D000000"
+    },
+    {
+      "name": "pay_bind_sheet_background",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "service_card_font",
+      "value": "#66000000"
+    },
+    {
+      "name": "service_font_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "message_user_background",
+      "value": "#1AE64566"
+    },
+    {
+      "name": "pay_contact_color",
+      "value": "#99000000"
+    },
+    {
+      "name": "pay_config_background_selected",
+      "value": "#0DCF0A2C"
+    },
+    {
+      "name": "price_tag_border_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "comment_background_color",
+      "value": "#1AFFFFFF"
+    },
+    {
+      "name": "store_background_color",
+      "value": "#1AFFFFFF"
+    },
+    {
+      "name": "shop_price_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "shop_tab_text_color",
+      "value": "#99000000"
+    },
+    {
+      "name": "shop_tab_text_color_current",
+      "value": "#000000"
+    },
+    {
+      "name": "preferential_scheme_background_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "bag_item_remark_font_color",
+      "value": "#66000000"
+    },
+    {
+      "name": "bag_item_discounts_font_color",
+      "value": "#D0092D"
+    },
+    {
+      "name": "bag_item_discounts_border_color",
+      "value": "#66CF0A2C"
+    },
+    {
+      "name": "bag_item_price_color",
+      "value": "#CF0A2C"
+    },
+    {
+      "name": "pay_button_color",
+      "value": "#CF0A2C"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "ruoyi_hm",
+  "version": "1.0.1",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@ohos/axios": "^2.1.1",
+    "validator": "^13.9.0"
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}
