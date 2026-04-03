@@ -4,7 +4,7 @@ import { ToolbarList, Global, LoginCfg, HomeCfg, PersonCfg } from './type'
 export const footerMenu: ToolbarList = {
   toolbar: [
     {
-      text: '首页',
+      text: 'AI问答助理',
       ico: $r('app.media.ic_home'),
       url: 'pages/HomePage',
       num: 0
@@ -27,7 +27,10 @@ export const footerMenu: ToolbarList = {
 //全局页面配置
 export const global: Global = {
   logo: $r('app.media.logo'),
+  //bodyBackgroundColor: $r('app.color.background_main')
   bodyBackgroundColor: $r('sys.color.ohos_id_color_sub_background')
+
+  //bodyBackgroundColor: $r('dddddddd')
 }
 
 //登录页配置
@@ -45,7 +48,7 @@ export const login: LoginCfg = {
 
 //首页配置
 export const home: HomeCfg = {
-  title: '首页'
+  title: 'AI问答助理'
 }
 
 //我的配置
@@ -97,13 +100,13 @@ export const my: PersonCfg = {
       url: 'pages/my/UpdatePwdPage',
       num: 3
     },
-    {
+/*    {
       text: '帮助与反馈',
       ico: $r('app.media.ic_public_help'),
       color: undefined,
       url: undefined,
       num: 2
-    },
+    },*/
     {
       text: '退出登录',
       ico: $r('app.media.ic_public_favor'),

@@ -302,9 +302,9 @@ struct HomePage {
           Image(item.ico)
             .width(24)
             .height(24)
-            .fillColor(this.currentIndex == item.num ? '#007DFF' : '#182431')
+            .fillColor(this.currentIndex == item.num ? '#1FBD88' : '#182431')
           Text(item.text)
-            .fontColor(this.currentIndex == item.num ? '#007DFF' : '#182431')
+            .fontColor(this.currentIndex == item.num ? '#1FBD88' : '#182431')
             .fontSize(10)
             .lineHeight(14)
             .fontWeight(500)
@@ -324,7 +324,7 @@ struct HomePage {
     }
     .width('100%')
     .justifyContent(FlexAlign.Center)
-    .backgroundColor(0xFFFFFF)
+    .backgroundColor(Color.Transparent)
     .padding({ top: 10 })
   }
 
@@ -382,10 +382,33 @@ struct HomePage {
     .padding({ left: 16, right: 16, top: 16, bottom: 16 })
   }
 
+  // 清空对话记录
+  clearChat() {
+    this.messageList = [
+      { id: 1, text: '你好！我是AI问答助理，有什么可以帮助您的吗?', isUser: false, time: '09:30' }
+    ]
+    popMsg('已清空聊天记录')
+  }
+
   //显示输入框
   @Builder
   renderInputBar() {
     Row({ space: 10 }) {
+      // 清空按钮
+      Button() {
+        Image($r('app.media.ic_public_refresh'))
+          .width(20)
+          .height(20)
+          .fillColor('#1FBD88')
+      }
+      .height(40)
+      .width(40)
+      .borderRadius(20)
+      .backgroundColor('#F5F5F5')
+      .onClick(() => {
+        this.clearChat()
+      })
+
       TextInput({ placeholder: '请输入消息', text: this.inputText })
         .layoutWeight(1)
         .height(40)
@@ -398,51 +421,77 @@ struct HomePage {
           this.sendMessage()
         })
 
-      Button(this.isRecording ? '松开结束' : '按住说话')
-        .height(40)
-        .width(90)
-        .fontSize(14)
-        .borderRadius(20)
-        .backgroundColor(this.isRecording ? '#FF3B30' : '#007DFF')
-        .onTouch((event: TouchEvent) => {
-          if (event.type === TouchType.Down) {
-            // 按下开始录音
-            this.startRecording()
-          } else if (event.type === TouchType.Up || event.type === TouchType.Cancel) {
-            // 松开或取消停止录音
-            if (this.isRecording) {
-              this.stopRecording()
-            }
+      // 麦克风按钮（按住说话）
+      Button() {
+        Image($r('app.media.icon_voice'))
+          .width(24)
+          .height(24)
+          .fillColor('#1FBD88')
+      }
+      .height(40)
+      .width(40)
+      .backgroundColor(Color.Transparent)
+      .onTouch((event: TouchEvent) => {
+        if (event.type === TouchType.Down) {
+          // 按下开始录音
+          this.startRecording()
+        } else if (event.type === TouchType.Up || event.type === TouchType.Cancel) {
+          // 松开或取消停止录音
+          if (this.isRecording) {
+            this.stopRecording()
           }
-        })
+        }
+      })
 
-      Button('发送')
-        .height(40)
-        .width(70)
-        .fontSize(14)
-        .borderRadius(20)
-        .backgroundColor('#007DFF')
-        .onClick(() => {
-          this.sendMessage()
-        })
+      // 发送按钮
+      Button() {
+        Image($r('app.media.icon_send'))
+          .width(24)
+          .height(24)
+          .fillColor('#FFFFFF')
+      }
+      .height(40)
+      .width(40)
+      .backgroundColor('#1FBD88')
+      .borderRadius(20)
+      .enabled(this.inputText.trim() !== '')
+      .opacity(this.inputText.trim() ? 1 : 0.5)
+      .onClick(() => {
+        this.sendMessage()
+      })
     }
     .width('100%')
     .padding({ left: 16, right: 16, top: 10, bottom: 10 })
-    .backgroundColor('#FFFFFF')
+    //.backgroundColor('#FFFFFF')
   }
 
   build() {
     Navigation(this.pageStack) {
       Column() {
+        // 自定义标题栏
+        Row() {
+          Text(home.title)
+            .fontSize(20)
+            .fontWeight(FontWeight.Bold)
+            .fontColor('#FFFFFF')
+            .layoutWeight(1)
+        }
+        .width('100%')
+        .height(56)
+        .padding({ left: 20, right: 20 })
+
         this.renderMessageList()
         this.renderInputBar()
       }
       .height('100%')
       .width('100%')
-      .backgroundColor('#F0F0F0')
     }
-    .title(home.title)
-    .titleMode(NavigationTitleMode.Full)
+    .height('100%')
+    .width('100%')
+    .linearGradient({
+      angle: 135,
+      colors: [['#1FBD88', 0.0], ['#FFFFFF', 1.0]]
+    })
     .toolbarConfiguration(this.renderToolbar())
   }
 }

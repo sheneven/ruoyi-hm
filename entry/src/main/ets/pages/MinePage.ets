@@ -161,7 +161,7 @@ struct MinePage {
     .width('100%')
     .height('25%')
     .justifyContent(FlexAlign.SpaceBetween)
-    .backgroundColor($r('sys.color.ohos_id_color_emphasize_contrary'))
+    .backgroundColor($r('app.color.mine_page_green_start'))
     .margin({ left: 0, right: 0 })
   }
 
@@ -286,7 +286,7 @@ struct MinePage {
       right: 24,
       bottom: 16
     })
-    .margin({ top: -20 })
+    .margin({ top: 10 })
   }
 
   @Builder
@@ -314,8 +314,10 @@ struct MinePage {
           }) {
             //显示个人信息
             this.renderProfile()
-            //显示导航
-            this.renderNav();
+            //显示导航（只在有导航项时显示）
+            if (this.navList && this.navList.length > 0) {
+              this.renderNav();
+            }
             //显示菜单
             this.renderMenu();
           }
@@ -324,7 +326,13 @@ struct MinePage {
     }
     .height('100%')
     .alignItems(HorizontalAlign.Center)
-    .backgroundColor(global.bodyBackgroundColor)
+    .linearGradient({
+      angle: 135,
+      colors: [
+        [$r('app.color.mine_page_green_start'), 0.0],
+        [$r('app.color.mine_page_green_end'), 1.0]
+      ]
+    })
   }
 
   // 定义场景切换动画

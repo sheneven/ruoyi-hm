@@ -1,6 +1,20 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\shene\\.ohos\\config\\default_ruoyi-hm_jwPcwddTEoAxd7r3dm9p_9oeRH-ZpI6RPa1noMR-Vlk=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A45C8BD406BE5DCA8AFF38A59879BBE74D3D3DBE6ED92EECFD370C5DB81BEFC43342CA1E9229E",
+          "profile": "C:\\Users\\shene\\.ohos\\config\\default_ruoyi-hm_jwPcwddTEoAxd7r3dm9p_9oeRH-ZpI6RPa1noMR-Vlk=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\shene\\.ohos\\config\\default_ruoyi-hm_jwPcwddTEoAxd7r3dm9p_9oeRH-ZpI6RPa1noMR-Vlk=.p12",
+          "storePassword": "0000001A2000B8842778786CE1C685F663150D86069C8E6D0903C948C4D0158BDCA2F1A886A47BA30123"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",

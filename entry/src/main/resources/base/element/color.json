@@ -69,6 +69,18 @@
       "value": "#F1F3F5"
     },
     {
+      "name": "background_main",
+      "value": "#1FBD88"
+    },
+    {
+      "name": "mine_page_green_start",
+      "value": "#4CAF50"
+    },
+    {
+      "name": "mine_page_green_end",
+      "value": "#FFFFFF"
+    },
+    {
       "name": "text",
       "value": "#182431"
     },
